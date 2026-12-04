@@ -494,27 +494,99 @@ a:hover {
     background-color: #B4E943;
 }
 
-/* RODAPÉ */
 
-footer {
+
+
+.rodape {
     background-color: #EFECE1;
     color: #0B1320;
-    padding: 48px 40px;
-    text-align: center;
+    padding: 50px 5% 20px 5%;
+    text-align: left;
+    border-top: 6px solid #C9FF55;
 }
 
-footer strong {
+
+.rodape-coluna {
+    float: left;
+    padding-right: 20px;
+}
+
+.coluna1 {
+    width: 40%;
+}
+
+.coluna2 {
+    width: 25%;
+}
+
+.coluna3 {
+    width: 35%;
+}
+
+
+.limpar {
+    clear: both;
+}
+
+
+.rodape strong {
     display: block;
-    margin-bottom: 6px;
     font-family: "Archivo Black", sans-serif;
-    font-size: 21px;
-    font-weight: 400;
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 10px;
 }
 
-footer p {
+.rodape p {
     font-family: "Cormorant Garamond", serif;
-    font-size: 25px;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.rodape .rodape-selo {
+    color: #7052FF;
+    font-family: monospace;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+.rodape h3 {
+    color: #7052FF;
+    font-family: monospace;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+
+.rodape a {
+    display: block;
+    padding: 3px 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 20px;
+    color: #0B1320;
+}
+
+.rodape a:hover {
+    font-size: 20px;
+    color: #7052FF;
+    text-decoration: underline;
+}
+
+
+.rodape-base {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #CCC8B8;
+}
+
+.rodape .rodape-base p {
+    font-family: monospace;
+    font-size: 12px;
+    color: #4A5365;
 }
 
 /* article envolvendo as fotos sem alterar a grade */
 .grade-galeria > article { display: contents; }
+
+
